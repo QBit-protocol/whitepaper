@@ -1,8 +1,11 @@
 # QBit Protocol — Whitepaper & Technical Specification (RFC v1.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850188.svg)](https://doi.org/10.5281/zenodo.24850188)
+
 **Author:** N. A. Ward  
 **Contact:** `n.a.ward.pq@gmail.com`  
 **Whitepaper PDF:** [`QBit Whitepaper v1.0.pdf`](./QBit%20Whitepaper%20v1.0.pdf)  
+**Permanent Archive (DOI):** [https://doi.org/10.5281/zenodo.24850188](https://doi.org/10.5281/zenodo.24850188)  
 **License:** MIT
 
 ---
